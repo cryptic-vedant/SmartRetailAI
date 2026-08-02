@@ -1,0 +1,86 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello! Welcome to Smart Retail AI.",
+        "Hi! How can I help you today?"
+      ]
+    },
+
+    {
+      "tag": "store_hours",
+      "patterns": [
+        "store timing",
+        "when are you open",
+        "opening hours",
+        "closing time",
+        "shop timing"
+      ],
+      "responses": [
+        "Our stores are open from 9 AM to 9 PM every day."
+      ]
+    },
+
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "return policy",
+        "can i return a product",
+        "refund",
+        "exchange item",
+        "replace product"
+      ],
+      "responses": [
+        "Products can be returned within 7 days with the original bill."
+      ]
+    },
+
+    {
+      "tag": "order_status",
+      "patterns": [
+        "track my order",
+        "where is my order",
+        "order status",
+        "delivery status"
+      ],
+      "responses": [
+        "Please enter your order ID in the Orders section to track it."
+      ]
+    },
+
+    {
+      "tag": "payment",
+      "patterns": [
+        "payment methods",
+        "upi",
+        "credit card",
+        "cash",
+        "debit card"
+      ],
+      "responses": [
+        "We accept Cash, UPI, Credit Cards and Debit Cards."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "thanks"
+      ],
+      "responses": [
+        "Thank you for visiting Smart Retail AI!"
+      ]
+    }
+  ]
+}
