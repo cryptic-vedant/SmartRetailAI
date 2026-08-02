@@ -288,7 +288,7 @@ Supported Intents:
 
 **Vedant Tule**
 
-Artificial Intelligence & Machine Learning Student
+AIML Student
 
 ---
 
